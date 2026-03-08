@@ -15,7 +15,9 @@
     "rootDirs": [".", "./.react-router/types"],
     "baseUrl": ".",
     "paths": {
-      "~/*": ["./app/*"]
+      "~/*": ["./frontend/app/*"],
+      "@db/*": ["./database/db/*"],
+      "@server/*": ["./database/server/*"]
     },
     "esModuleInterop": true,
     "verbatimModuleSyntax": true,
